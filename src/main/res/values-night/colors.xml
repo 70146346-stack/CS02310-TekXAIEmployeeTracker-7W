@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#4D8EF0</color>
+    <color name="primary_dark">#0F172A</color>
+    <color name="bg_screen">#0F172A</color>
+    <color name="card_bg">#1E293B</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="icon_bg">#1E3A5F</color>
+    <color name="chip_bg">#14532D</color>
+    <color name="chip_text">#BBF7D0</color>
+</resources>

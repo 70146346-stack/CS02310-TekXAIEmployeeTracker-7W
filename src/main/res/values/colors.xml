@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="primary">#0B5CD5</color>
+    <color name="primary_dark">#0A3F94</color>
+    <color name="bg_screen">#EEF5FF</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="icon_bg">#EAF2FF</color>
+    <color name="chip_bg">#E8F5E9</color>
+    <color name="chip_text">#166534</color>
+    <color name="success">#16A34A</color>
+    <color name="warning">#D97706</color>
+    <color name="danger">#DC2626</color>
+</resources>
